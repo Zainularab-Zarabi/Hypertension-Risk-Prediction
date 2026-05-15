@@ -3,7 +3,7 @@
 ## Overview
 This project uses the 2022 Canadian Community Health Survey (CCHS) dataset to predict high blood pressure risk using demographic, socioeconomic, and behavioural factors. The goal was to compare machine learning models and select a model that is useful for health-risk screening.
 
-## Problem
+## Problem Statement
 High blood pressure is an important public health risk factor. This project explores whether survey-based variables such as age group, sex, smoking status, alcohol consumption, BMI risk, income, education, household size, region, immigration status, food security, and stress can help identify people with a higher likelihood of hypertension.
 
 ## Tools Used
@@ -20,9 +20,9 @@ Key preparation steps included:
 - Parsed and reviewed the CCHS data dictionary.
 - Selected variables based on relevance, coverage, and leakage risk.
 - Excluded minors and focused the modeling dataset on adults.
-- Recoded categorical survey responses into modeling-ready variables.
+- Recoded categorical survey responses into modeling ready variables.
 - Treated “Not Stated” responses as missing values.
-- Treated some valid skips contextually, such as alcohol-related skips representing no alcohol consumption.
+- Treated some valid skips contextually, such as alcohol related skips representing no alcohol consumption.
 - Removed variables with leakage risk or poor interpretability.
 - Created a final recoded modeling dataset with 63,318 adult respondents.
 
@@ -56,7 +56,7 @@ Final test performance for the selected model:
 Interpretation:
 The model is better at identifying people with hypertension than avoiding false positives. This is acceptable for a screening-style project, where the goal is to identify potentially high-risk individuals for further review.
 
-## Visulization Screenshots
+## Visualization Screenshots
 ### Predicted Probability Distribution
 ![Predicted Probability Distribution](images/predicted_probability_distribution.png)
 
