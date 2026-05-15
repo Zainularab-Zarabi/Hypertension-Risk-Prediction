@@ -56,7 +56,7 @@ Final test performance for the selected model:
 Interpretation:
 The model is better at identifying people with hypertension than avoiding false positives. This is acceptable for a screening-style project, where the goal is to identify potentially high-risk individuals for further review.
 
-## Screenshots
+## Visulization Screenshots
 ### Predicted Probability Distribution
 ![Predicted Probability Distribution](images/predicted_probability_distribution.png)
 
@@ -68,10 +68,10 @@ The model is better at identifying people with hypertension than avoiding false 
 
 ## Limitations
 - The model is based on survey data, not clinical measurements.
-- Missingness patterns were not fully tested for missing-not-at-random behaviour.
+- Missingness patterns were not fully tested for missing not at random behaviour.
 - Some health-related predictors could introduce leakage and should be handled carefully.
 - The model should not be used for medical diagnosis.
-- More validation would be required before real-world use.
+- More validation would be required before real world use.
 
 ## My Contribution
 This was a team machine learning project. My contribution included supporting the analytics workflow, understanding the data preparation and feature engineering process, reviewing model results, contributing to interpretation of findings, and preparing the project for portfolio presentation.
